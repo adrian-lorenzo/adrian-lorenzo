@@ -1,32 +1,24 @@
 ## Hello! 👋
 
-**My name is [Adrián Lorenzo](https://adrianlorenzo.dev)** and I live in Gran Canaria, Spain 🇪🇸, with my family! 
+I’m [Adrián Lorenzo](https://adrianlorenzo.dev) — a _Machine Learning Researcher_ and _Chief Research Officer_ at [The Agile Monkeys](https://www.theagilemonkeys.com).
 
-I currently work as **Chief Innovation Officer at [The Agile Monkeys](https://www.theagilemonkeys.com)**.
+I focus on cutting-edge Machine Learning (ML) and Artificial Intelligence (AI) research, specializing in:
 
-I love **Artificial Intelligence, Natural Language Processing, Computer Vision, and Software Engineering**, but I enjoy everything related to computer science (For example, metaprogramming, discrete optimization, and security).
+- **Natural Language Processing (NLP)**: advancing language models, semantic analysis, and generative AI.
+- **Information Retrieval & Multimodal Knowledge Representation**: building systems that understand and utilize complex data.
 
-I have experience working in:
+Some notable projects I've worked on:
 
-- Information Retrieval (Extractive and Generative)
-- Language Understanding
-- Knowledge Representation
-- Pattern Recognition
-- Semantics Analysis and Extraction
+- **Multimodal Generative agents projects** that integrate Natural Language Processing and Computer Vision for enhanced context understanding.
+- **High-performance multimodal search engines** and scalable language processing systems.
 
-Some of the programming languages that I enjoy using and that I have used a lot are **Python, Go, C/C++, Kotlin, Swift, Java, Rust, and Typescript.** Other relevant tools, like frameworks, libraries, and services that I have used to work on my projects are: 
+To bring ideas to life, I've worked with a variety of tools and languages:
 
-- **Machine learning**: Tensorflow, PyTorch, Scikit-learn, Pillow, 🤗datasets, 🤗transformers
-- **Data:** Numpy, Pandas, Delta Lake
-- **Vector Storage:** FAISS, Annoy, Weaviate
-- **Virtualization**: Docker, Docker Compose
-- **Workflows and pipelines:** Apache Airflow
-- **Backend applications**: Spring Framework, Gin, Nest.js, FastAPI, Flask
-- **User interfaces**: SwiftUI, Swift Combine, Android Jetpack, Kotlin Coroutines, UIKit, React
-- **Cloud providers**: Amazon Web Services, Google Cloud Platform, Azure
+- Programming Languages: Python, Go, C/C++, Rust, Kotlin, Swift, Java.
+- Machine Learning Tools: PyTorch, TensorFlow, JAX, Hugging Face Transformers, sentence transformers, ONNX, etc.
+- Data Processing: Numpy, Pandas, Delta Lake, HuggingFace Datasets.
 
-I don't feel linked to any technology emotionally. **I use them as tools to achieve an objective, but my objective is not to use them.** With all of them, I have worked on several projects related to Machine Learning and Software Engineering.
+I’m always up for discussing new research, exchanging ideas, and meeting others passionate about Machine Learning. Reach out if you’re interested in collaboration, open-source projects, or discussing ML research:
 
-**I'm open to helping and collaborating on things that can bring value to the community.** If that is the case, don't hesitate to get in touch with me.
-
-If you want to get in touch with me, **you can contact me through [LinkedIn](https://www.linkedin.com/in/adrianlorenzomelian/) or [Twitter](https://twitter.com/xAdrianLorenzo).**
+- [LinkedIn](https://www.linkedin.com/in/adrianlorenzomelian/)
+- [Twitter](https://twitter.com/xAdrianLorenzo)
