@@ -12,12 +12,6 @@ Some notable projects I've worked on:
 - **Multimodal Generative agents projects** that integrate Natural Language Processing and Computer Vision for enhanced context understanding.
 - **High-performance multimodal search engines** and scalable language processing systems.
 
-To bring ideas to life, I've worked with a variety of tools and languages:
-
-- Programming Languages: Python, Go, C/C++, Rust, Kotlin, Swift, Java.
-- Machine Learning Tools: PyTorch, TensorFlow, JAX, Hugging Face Transformers, sentence transformers, ONNX, etc.
-- Data Processing: Numpy, Pandas, Delta Lake, HuggingFace Datasets.
-
 I’m always up for discussing new research, exchanging ideas, and meeting others passionate about Machine Learning. Reach out if you’re interested in collaboration, open-source projects, or discussing ML research:
 
 - [LinkedIn](https://www.linkedin.com/in/adrianlorenzomelian/)
