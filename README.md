@@ -1,18 +1,12 @@
-## Hello! 👋
+I’m [Adrián Lorenzo](https://adrianlorenzo.dev/), an **AI researcher / engineer**, currently Chief Research Officer at [The Agile Monkeys](https://www.theagilemonkeys.com). 
 
-I’m [Adrián Lorenzo](https://adrianlorenzo.dev) — a _Machine Learning Researcher_ and _Chief Research Officer_ at [The Agile Monkeys](https://www.theagilemonkeys.com).
+I’m interested in pushing AI toward more general intelligence by getting systems closer to the messy, real world—agentic architectures, multimodal reasoning and action, and simulation of environments and human interaction.
 
-I focus on cutting-edge Machine Learning (ML) and Artificial Intelligence (AI) research, specializing in:
+Lately I’ve:
 
-- **Natural Language Processing (NLP)**: advancing language models, semantic analysis, and generative AI.
-- **Information Retrieval & Multimodal Knowledge Representation**: building systems that understand and utilize complex data.
+* built agentic, multimodal systems that perceive, plan, and act across workflows.
+* improved models with data/feedback curation, instruction tuning and adapters, targeted fine-tuning, and reliability features like fallbacks, guardrails, and observability.
+* led small research-engineering teams from idea to product with clear roadmaps tied to measurable impact.
+* built high-performance information retrieval systems.
 
-Some notable projects I've worked on:
-
-- **Multimodal Generative agents projects** that integrate Natural Language Processing and Computer Vision for enhanced context understanding.
-- **High-performance multimodal search engines** and scalable language processing systems.
-
-I’m always up for discussing new research, exchanging ideas, and meeting others passionate about Machine Learning. Reach out if you’re interested in collaboration, open-source projects, or discussing ML research:
-
-- [LinkedIn](https://www.linkedin.com/in/adrianlorenzomelian/)
-- [Twitter](https://twitter.com/xAdrianLorenzo)
+If you want to talk, just say hi on [LinkedIn](https://www.linkedin.com/in/adrianlorenzomelian/) · [Twitter](https://twitter.com/xAdrianLorenzo).
